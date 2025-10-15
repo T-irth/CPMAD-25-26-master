@@ -1,0 +1,9 @@
+.dart_tool/
+.idea/
+.vscode/
+build/
+ios/Flutter/Flutter.framework
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
